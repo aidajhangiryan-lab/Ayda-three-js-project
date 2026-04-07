@@ -15,6 +15,7 @@ import {
     plane 
     ,ambientLight,directionalLight,rimLight,sparkleLight
 } from './main.js';
+
 animationSettings.isRotating = false;
 
 
